@@ -1,10 +1,10 @@
 {
-  "version": "3.0.16",
+  "version": "3.0.17",
   "version_app": "3.1.2",
-  "build_number": 16,
-  "download_url": "https://github.com/CyberBOTWEA/NinjaBiller/releases/download/v3.0.16/ninjabiller-v3.0.16.apk",
-  "release_notes": "- Penambahan Verifikasi Device ID untuk mencegah penyalahgunaan aplikasi\n- Penambahan Fitur WhatsApp Blast Auto / Bot\n- Perbaikan Fitur Tagihan",
-  "force_update": true,
-  "release_date": "2026-12-22",
-  "file_size": 100156812
+  "build_number": 17,
+  "download_url": "https://github.com/CyberBOTWEA/NinjaBiller/releases/download/v3.0.17/ninjabiller-v3.0.17.apk",
+  "release_notes": "- Perbaikan Bug Cek Tagihan",
+  "force_update": false,
+  "release_date": "2026-12-25",
+  "file_size": 100500848
 }
