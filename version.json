@@ -4,7 +4,7 @@
   "build_number": 17,
   "download_url": "https://github.com/CyberBOTWEA/NinjaBiller/releases/download/v3.0.17/ninjabiller-v3.0.17.apk",
   "release_notes": "- Perbaikan Bug Cek Tagihan",
-  "force_update": false,
+  "force_update": true,
   "release_date": "2026-12-25",
   "file_size": 100500848
 }
